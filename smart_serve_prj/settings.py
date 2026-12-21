@@ -4,7 +4,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = "django-insecure-change-this-key-before-deployment"
 DEBUG = True
 ALLOWED_HOSTS = ['smart-serve-prj.onrender.com']
-
+CSRF_TRUSTED_ORIGINS = [
+    'https://smart-serve-prj.onrender.com',
+]
 INSTALLED_APPS = [
     "django.contrib.admin",
     "django.contrib.auth",
